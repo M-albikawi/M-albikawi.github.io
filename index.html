@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moussa Albikawi — Profiel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=6" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo" id="logo">MA</a>
+      <div class="nav-links">
+        <a href="#about" data-i18n="navAbout">Over mij</a>
+        <a href="#journey" data-i18n="navStudies">Studies</a>
+        <a href="#certificates" data-i18n="navCerts">Certificaten</a>
+        <a href="#skills" data-i18n="navSkills">Vaardigheden</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Taal / Language / Langue">
+        <button data-lang="nl">NL</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="fr">FR</button>
+      </div>
+      <button class="theme-btn" id="themeBtn" aria-label="Wissel thema">◐</button>
+    </div>
+  </nav>
+
+  <main id="top" class="container">
+    <!-- Profielkaart (links op brede schermen) -->
+    <aside class="side">
+    <section class="card profile reveal">
+      <div class="banner"></div>
+      <div class="profile-body">
+        <div class="avatar" id="avatar"></div>
+        <div class="profile-actions">
+          <a class="btn btn-primary" id="contactBtn" href="#contact" data-i18n="contactMe">Contacteer mij</a>
+          <a class="btn btn-ghost" id="cvBtn" download data-i18n="downloadCv">Download CV</a>
+        </div>
+        <h1 id="name"></h1>
+        <p class="headline" id="headline"></p>
+        <p class="location" id="location"></p>
+        <div class="socials" id="socials"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+    </aside>
+
+    <div class="content">
+
+    <section id="about" class="card reveal">
+      <h2 data-i18n="about">Over mij</h2>
+      <p class="about-text" id="about-text"></p>
+    </section>
+
+    <section class="card reveal">
+      <h2 data-i18n="passions">Waar ik gepassioneerd over ben</h2>
+      <div class="grid passions" id="passions"></div>
+    </section>
+
+    <section id="journey" class="card reveal">
+      <h2 data-i18n="education">Opleidingen</h2>
+      <div class="timeline" id="education"></div>
+    </section>
+
+    <section class="card reveal" id="experienceCard">
+      <h2 data-i18n="experience">Ervaring</h2>
+      <div class="timeline" id="experience"></div>
+    </section>
+
+    <section id="certificates" class="card reveal">
+      <h2 data-i18n="certs">Licenties & certificaten</h2>
+      <div class="grid certs" id="certs"></div>
+    </section>
+
+    <section id="skills" class="card reveal">
+      <h2 data-i18n="skills">Vaardigheden</h2>
+      <div class="skills" id="skillsList"></div>
+      <h3 class="sub" data-i18n="languages">Talen</h3>
+      <div class="langs" id="langs"></div>
+    </section>
+
+    <section id="contact" class="card contact reveal">
+      <h2 data-i18n="contactTitle">Laten we connecten</h2>
+      <p data-i18n="contactText">Interesse in een samenwerking, stage of gewoon een babbel? Stuur me gerust een bericht.</p>
+      <a class="btn btn-primary btn-lg" id="mailBtn" data-i18n="sendMail">Stuur een e-mail</a>
+      <p class="mail-text" id="mailText"></p>
+      <div class="socials center" id="contactSocials"></div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> <span id="footName"></span></footer>
+
+  <script src="data.js?v=6"></script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
