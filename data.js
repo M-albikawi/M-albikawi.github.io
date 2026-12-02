@@ -12,7 +12,14 @@ const PROFILE = {
     fr: "Étudiant en Gestion des systèmes et réseaux @ HOGENT · Ouvert au travail, à la technologie & aux collaborations",
   },
   location: { nl: "Oost-Vlaanderen, België", en: "East Flanders, Belgium", fr: "Flandre-Orientale, Belgique" },
-  photo: "IMG_4875.PNG",
+  photo: "photo.jpg",
+
+  // Wisselende tekst bovenaan (typ-animatie)
+  roles: {
+    nl: ["Systeem- & netwerkbeheer", "IT-infrastructuur", "Windows Server & Active Directory", "Data-analyse", "Troubleshooting"],
+    en: ["Systems & network administration", "IT infrastructure", "Windows Server & Active Directory", "Data analysis", "Troubleshooting"],
+    fr: ["Gestion des systèmes & réseaux", "Infrastructure IT", "Windows Server & Active Directory", "Analyse de données", "Dépannage"],
+  },
   photoPosition: "center 50%", // verschuif de uitsnede (lager % = meer naar boven)
   email: "moussa.albikawi05@gmail.com",
   links: {
@@ -322,9 +329,10 @@ const PROFILE = {
   ],
 
   languages: [
-    { name: { nl: "Arabisch", en: "Arabic", fr: "Arabe" }, level: { nl: "Moedertaal", en: "Native", fr: "Langue maternelle" } },
-    { name: { nl: "Nederlands", en: "Dutch", fr: "Néerlandais" }, level: { nl: "Zeer goed", en: "Very good", fr: "Très bon" } },
-    { name: { nl: "Engels", en: "English", fr: "Anglais" }, level: { nl: "Goed — vlotte conversatie", en: "Good — fluent conversation", fr: "Bon — conversation fluide" } },
-    { name: { nl: "Frans", en: "French", fr: "Français" }, level: { nl: "Basis", en: "Basic", fr: "Notions de base" } },
+    // dots = niveau op 5
+    { name: { nl: "Arabisch", en: "Arabic", fr: "Arabe" }, dots: 5, level: { nl: "Moedertaal", en: "Native", fr: "Langue maternelle" } },
+    { name: { nl: "Nederlands", en: "Dutch", fr: "Néerlandais" }, dots: 4, level: { nl: "Zeer goed", en: "Very good", fr: "Très bon" } },
+    { name: { nl: "Engels", en: "English", fr: "Anglais" }, dots: 4, level: { nl: "Goed — vlotte conversatie", en: "Good — fluent conversation", fr: "Bon — conversation fluide" } },
+    { name: { nl: "Frans", en: "French", fr: "Français" }, dots: 1, level: { nl: "Basis", en: "Basic", fr: "Notions de base" } },
   ],
 };
